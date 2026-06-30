@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+.cache/
+*.log
+firebase_options.dart
+google-services.json
+GoogleService-Info.plist
